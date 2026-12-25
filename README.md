@@ -30,8 +30,8 @@ A modern React dashboard application for managing tech repair store operations i
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd dashboard_task
+git clone https://github.com/0xzahed/dashboard-task.git
+cd dashboard-task
 ```
 
 2. Install dependencies:
